@@ -1,0 +1,2193 @@
+[
+  {
+    "term": "circular flow diagram",
+    "definition": "a diagram that views the economy as consisting of households and firms interacting in a goods and services market and a labor market",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "command economy",
+    "definition": "an economy where economic decisions are passed down from government authority and where the government owns the resources",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "division of labor",
+    "definition": "the way in which different workers divide required tasks to produce a good or service",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "economics",
+    "definition": "the study of how humans make choices under conditions of scarcity",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "economies of scale",
+    "definition": "when the average cost of producing each individual unit declines as total output increases",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "exports",
+    "definition": "products (goods and services) made domestically and sold abroad",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "fiscal policy",
+    "definition": "economic policies that involve government spending and taxes",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "globalization",
+    "definition": "the trend in which buying and selling in markets have increasingly crossed national borders",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "goods and services market",
+    "definition": "a market in which firms are sellers of what they produce and households are buyers",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "gross domestic product (GDP)",
+    "definition": "measure of the size of total production in an economy",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "imports",
+    "definition": "products (goods and services) made abroad and then sold domestically",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "labor market",
+    "definition": "the market in which households sell their labor as workers to business firms or other employers",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "macroeconomics",
+    "definition": "the branch of economics that focuses on broad issues such as growth, unemployment, inflation, and trade balance",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "market",
+    "definition": "interaction between potential buyers and sellers; a combination of demand and supply",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "market economy",
+    "definition": "an economy where economic decisions are decentralized, private individuals own resources, and businesses supply goods and services based on demand",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "microeconomics",
+    "definition": "the branch of economics that focuses on actions of particular agents within the economy, like households, workers, and business firms",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "model",
+    "definition": "see theory",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "monetary policy",
+    "definition": "policy that involves altering the level of interest rates, the availability of credit in the economy, and the extent of borrowing",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "private enterprise",
+    "definition": "system where private individuals or groups of private individuals own and operate the means of production (resources and businesses)",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "scarcity",
+    "definition": "when human wants for goods and services exceed the available supply",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "specialization",
+    "definition": "when workers or firms focus on particular tasks for which they are well-suited within the overall production process",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "theory",
+    "definition": "a representation of an object or situation that is simplified while including enough of the key features to help us understand the object or situation",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "traditional economy",
+    "definition": "typically an agricultural economy where things are done the same as they have always been done",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "underground economy",
+    "definition": "a market where the buyers and sellers make transactions in violation of one or more government regulations",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/1-key-terms",
+    "chapter": "1: Welcome to Economics!"
+  },
+  {
+    "term": "allocative efficiency",
+    "definition": "when the mix of goods produced represents the mix that society most desires",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "budget constraint",
+    "definition": "all possible consumption combinations of goods that someone can afford, given the prices of goods, when all income is spent; the boundary of the opportunity set",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "comparative advantage",
+    "definition": "when a country can produce a good at a lower cost in terms of other goods; or, when a country has a lower opportunity cost of production",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "invisible hand",
+    "definition": "Adam Smith's concept that individuals' self-interested behavior can lead to positive social outcomes",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "law of diminishing marginal utility",
+    "definition": "as we consume more of a good or service, the utility we get from additional units of the good or service tends to become smaller than what we received from earlier units",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "law of diminishing returns",
+    "definition": "as we add additional increments of resources to producing a good or service, the marginal benefit from those additional increments will decline",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "marginal analysis",
+    "definition": "examination of decisions on the margin, meaning a little more or a little less from the status quo",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "normative statement",
+    "definition": "statement which describes how the world should be",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "opportunity cost",
+    "definition": "measures cost by what we give up/forfeit in exchange; opportunity cost measures the value of the forgone alternative",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "opportunity set",
+    "definition": "all possible combinations of consumption that someone can afford given the prices of goods and the individual’s income",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "positive statement",
+    "definition": "statement which describes the world as it is",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "production possibilities frontier (PPF)",
+    "definition": "a diagram that shows the productively efficient combinations of two products that an economy can produce given the resources it has available.",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "productive efficiency",
+    "definition": "when it is impossible to produce more of one good (or service) without decreasing the quantity produced of another good (or service)",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "sunk costs",
+    "definition": "costs that we make in the past that we cannot recover",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "utility",
+    "definition": "satisfaction, usefulness, or value one obtains from consuming goods and services",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/2-key-terms",
+    "chapter": "2: Choice in a World of Scarcity"
+  },
+  {
+    "term": "ceteris paribus",
+    "definition": "other things being equal",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "complements",
+    "definition": "goods that are often used together so that consumption of one good tends to enhance consumption of the other",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "consumer surplus",
+    "definition": "the extra benefit consumers receive from buying a good or service, measured by what the individuals would have been willing to pay minus the amount that they actually paid",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "deadweight loss",
+    "definition": "the loss in social surplus that occurs when a market produces an inefficient quantity",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "demand",
+    "definition": "the relationship between price and the quantity demanded of a certain good or service",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "demand curve",
+    "definition": "a graphic representation of the relationship between price and quantity demanded of a certain good or service, with quantity on the horizontal axis and the price on the vertical axis",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "demand schedule",
+    "definition": "a table that shows a range of prices for a certain good or service and the quantity demanded at each price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "economic surplus",
+    "definition": "see social surplus",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "equilibrium",
+    "definition": "the situation where quantity demanded is equal to the quantity supplied; the combination of price and quantity where there is no economic pressure from surpluses or shortages that would cause price or quantity to change",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "equilibrium price",
+    "definition": "the price where quantity demanded is equal to quantity supplied",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "equilibrium quantity",
+    "definition": "the quantity at which quantity demanded and quantity supplied are equal for a certain price level",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "excess demand",
+    "definition": "at the existing price, the quantity demanded exceeds the quantity supplied; also called a shortage",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "excess supply",
+    "definition": "at the existing price, quantity supplied exceeds the quantity demanded; also called a surplus",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "factors of production",
+    "definition": "the resources such as labor, materials, and machinery that are used to produce goods and services; also called inputs",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "inferior good",
+    "definition": "a good in which the quantity demanded falls as income rises, and in which quantity demanded rises and income falls",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "inputs",
+    "definition": "the resources such as labor, materials, and machinery that are used to produce goods and services; also called factors of production",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "law of demand",
+    "definition": "the common relationship that a higher price leads to a lower quantity demanded of a certain good or service and a lower price leads to a higher quantity demanded, while all other variables are held constant",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "law of supply",
+    "definition": "the common relationship that a higher price leads to a greater quantity supplied and a lower price leads to a lower quantity supplied, while all other variables are held constant",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "normal good",
+    "definition": "a good in which the quantity demanded rises as income rises, and in which quantity demanded falls as income falls",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "price",
+    "definition": "what a buyer pays for a unit of the specific good or service",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "price ceiling",
+    "definition": "a legal maximum price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "price control",
+    "definition": "government laws to regulate prices instead of letting market forces determine prices",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "price floor",
+    "definition": "a legal minimum price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "producer surplus",
+    "definition": "the extra benefit producers receive from selling a good or service, measured by the price the producer actually received minus the price the producer would have been willing to accept",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "quantity demanded",
+    "definition": "the total number of units of a good or service consumers are willing to purchase at a given price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "quantity supplied",
+    "definition": "the total number of units of a good or service producers are willing to sell at a given price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "shift in demand",
+    "definition": "when a change in some economic factor (other than price) causes a different quantity to be demanded at every price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "shift in supply",
+    "definition": "when a change in some economic factor (other than price) causes a different quantity to be supplied at every price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "shortage",
+    "definition": "at the existing price, the quantity demanded exceeds the quantity supplied; also called excess demand",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "social surplus",
+    "definition": "the sum of consumer surplus and producer surplus",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "substitute",
+    "definition": "a good that can replace another to some extent, so that greater consumption of one good can mean less of the other",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "supply",
+    "definition": "the relationship between price and the quantity supplied of a certain good or service",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "supply curve",
+    "definition": "a line that shows the relationship between price and quantity supplied on a graph, with quantity supplied on the horizontal axis and price on the vertical axis",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "supply schedule",
+    "definition": "a table that shows a range of prices for a good or service and the quantity supplied at each price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "surplus",
+    "definition": "at the existing price, quantity supplied exceeds the quantity demanded; also called excess supply",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "total surplus",
+    "definition": "see social surplus",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/3-key-terms",
+    "chapter": "3: Demand and Supply"
+  },
+  {
+    "term": "interest rate",
+    "definition": "the “price” of borrowing in the financial market; a rate of return on an investment",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/4-key-terms",
+    "chapter": "4: Labor and Financial Markets"
+  },
+  {
+    "term": "minimum wage",
+    "definition": "a price floor that makes it illegal for an employer to pay employees less than a certain hourly rate",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/4-key-terms",
+    "chapter": "4: Labor and Financial Markets"
+  },
+  {
+    "term": "usury laws",
+    "definition": "laws that impose an upper limit on the interest rate that lenders can charge",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/4-key-terms",
+    "chapter": "4: Labor and Financial Markets"
+  },
+  {
+    "term": "constant unitary elasticity",
+    "definition": "when a given percent price change in price leads to an equal percentage change in quantity demanded or supplied",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "cross-price elasticity of demand",
+    "definition": "the percentage change in the quantity of good A that is demanded as a result of a percentage change in the price of good B",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "elastic demand",
+    "definition": "when the elasticity of demand is greater than one, indicating a high responsiveness of quantity demanded or supplied to changes in price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "elastic supply",
+    "definition": "when the elasticity of either supply is greater than one, indicating a high responsiveness of quantity demanded or supplied to changes in price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "elasticity",
+    "definition": "an economics concept that measures responsiveness of one variable to changes in another variable",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "elasticity of savings",
+    "definition": "the percentage change in the quantity of savings divided by the percentage change in interest rates",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "inelastic demand",
+    "definition": "when the elasticity of demand is less than one, indicating that a 1 percent increase in price paid by the consumer leads to less than a 1 percent change in purchases (and vice versa); this indicates a low responsiveness by consumers to price changes",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "inelastic supply",
+    "definition": "when the elasticity of supply is less than one, indicating that a 1 percent increase in price paid to the firm will result in a less than 1 percent increase in production by the firm; this indicates a low responsiveness of the firm to price increases (and vice versa if prices drop)",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "infinite elasticity",
+    "definition": "the extremely elastic situation of demand or supply where quantity changes by an infinite amount in response to any change in price; horizontal in appearance",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "perfect elasticity",
+    "definition": "see infinite elasticity",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "perfect inelasticity",
+    "definition": "see zero elasticity",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "price elasticity",
+    "definition": "the relationship between the percent change in price resulting in a corresponding percentage change in the quantity demanded or supplied",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "price elasticity of demand",
+    "definition": "percentage change in the quantity demanded of a good or service divided the percentage change in price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "price elasticity of supply",
+    "definition": "percentage change in the quantity supplied divided by the percentage change in price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "tax incidence",
+    "definition": "manner in which the tax burden is divided between buyers and sellers",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "unitary elasticity",
+    "definition": "when the calculated elasticity is equal to one indicating that a change in the price of the good or service results in a proportional change in the quantity demanded or supplied",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "wage elasticity of labor supply",
+    "definition": "the percentage change in hours worked divided by the percentage change in wages",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "zero inelasticity",
+    "definition": "the highly inelastic case of demand or supply in which a percentage change in price, no matter how large, results in zero change in the quantity; vertical in appearance",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/5-key-terms",
+    "chapter": "5: Elasticity"
+  },
+  {
+    "term": "behavioral economics",
+    "definition": "a branch of economics that seeks to enrich the understanding of decision-making by integrating the insights of psychology and by investigating how given dollar amounts can mean different things to individuals depending on the situation",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-terms",
+    "chapter": "6: Consumer Choices"
+  },
+  {
+    "term": "budget constraint (or budget line)",
+    "definition": "shows the possible combinations of two goods that are affordable given a consumer’s limited income",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-terms",
+    "chapter": "6: Consumer Choices"
+  },
+  {
+    "term": "consumer equilibrium",
+    "definition": "point on the budget line where the consumer gets the most satisfaction; this occurs when the ratio of the prices of goods is equal to the ratio of the marginal utilities.",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-terms",
+    "chapter": "6: Consumer Choices"
+  },
+  {
+    "term": "diminishing marginal utility",
+    "definition": "the common pattern that each marginal unit of a good consumed provides less of an addition to utility than the previous unit",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-terms",
+    "chapter": "6: Consumer Choices"
+  },
+  {
+    "term": "fungible",
+    "definition": "the idea that units of a good, such as dollars, ounces of gold, or barrels of oil are capable of mutual substitution with each other and carry equal value to the individual",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-terms",
+    "chapter": "6: Consumer Choices"
+  },
+  {
+    "term": "income effect",
+    "definition": "a higher price means that, in effect, the buying power of income has been reduced, even though actual income has not changed; always happens simultaneously with a substitution effect",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-terms",
+    "chapter": "6: Consumer Choices"
+  },
+  {
+    "term": "marginal utility",
+    "definition": "the additional utility provided by one additional unit of consumption",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-terms",
+    "chapter": "6: Consumer Choices"
+  },
+  {
+    "term": "marginal utility per dollar",
+    "definition": "the additional satisfaction gained from purchasing a good given the price of the product; MU/Price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-terms",
+    "chapter": "6: Consumer Choices"
+  },
+  {
+    "term": "substitution effect",
+    "definition": "when a price changes, consumers have an incentive to consume less of the good with a relatively higher price and more of the good with a relatively lower price; always happens simultaneously with an income effect",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-terms",
+    "chapter": "6: Consumer Choices"
+  },
+  {
+    "term": "total utility",
+    "definition": "satisfaction derived from consumer choices",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/6-key-terms",
+    "chapter": "6: Consumer Choices"
+  },
+  {
+    "term": "accounting profit",
+    "definition": "total revenues minus explicit costs, including depreciation",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "average profit",
+    "definition": "profit divided by the quantity of output produced; also known as profit margin",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "average total cost",
+    "definition": "total cost divided by the quantity of output",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "average variable cost",
+    "definition": "variable cost divided by the quantity of output",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "constant returns to scale",
+    "definition": "expanding all inputs proportionately does not change the average cost of production",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "diminishing marginal productivity",
+    "definition": "general rule that as a firm employs more labor, eventually the amount of additional output produced declines",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "diseconomies of scale",
+    "definition": "the long-run average cost of producing output increases as total output increases",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "economic profit",
+    "definition": "total revenues minus total costs (explicit plus implicit costs)",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "economies of scale",
+    "definition": "the long-run average cost of producing output decreases as total output increases",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "explicit costs",
+    "definition": "out-of-pocket costs for a firm, for example, payments for wages and salaries, rent, or materials",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "factors of production (or inputs)",
+    "definition": "resources that firms use to produce their products, for example, labor and capital",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "firm",
+    "definition": "an organization that combines inputs of labor, capital, land, and raw or finished component materials to produce outputs.",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "fixed cost",
+    "definition": "cost of the fixed inputs; expenditure that a firm must make before production starts and that does not change regardless of the production level",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "fixed inputs",
+    "definition": "factors of production that can’t be easily increased or decreased in a short period of time",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "implicit costs",
+    "definition": "opportunity cost of resources already owned by the firm and used in business, for example, expanding a factory onto land already owned",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "long run",
+    "definition": "period of time during which all of a firm’s inputs are variable",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "long-run average cost (LRAC) curve",
+    "definition": "shows the lowest possible average cost of production, allowing all the inputs to production to vary so that the firm is choosing its production technology",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "marginal cost",
+    "definition": "the additional cost of producing one more unit; mathematically, M C = Δ T C / Δ L M C = Δ T C / Δ L",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "marginal product",
+    "definition": "change in a firm’s output when it employees more labor;  mathematically, M P = Δ T P / Δ L M P = Δ T P / Δ L",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "private enterprise",
+    "definition": "the ownership of businesses by private individuals",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "production",
+    "definition": "the process of combining inputs to produce outputs, ideally of a value greater than the value of the inputs",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "production function",
+    "definition": "mathematical equation that tells how much output a firm can produce with given amounts of the inputs",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "production technologies",
+    "definition": "alternative methods of combining inputs to produce output",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "revenue",
+    "definition": "income from selling a firm’s product; defined as price times quantity sold",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "short run",
+    "definition": "period of time during which at least one or more of the firm’s inputs is fixed",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "short-run average cost (SRAC) curve",
+    "definition": "the average total cost curve in the short term; shows the total of the average fixed costs and the average variable costs",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "total cost",
+    "definition": "the sum of fixed and variable costs of production",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "total product",
+    "definition": "synonym for a firm’s output",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "variable cost",
+    "definition": "cost of production that increases with the quantity produced; the cost of the variable inputs",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "variable inputs",
+    "definition": "factors of production that a firm can easily increase or decrease in a short period of time",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/7-key-terms",
+    "chapter": "7: Production, Costs, and Industry Structure"
+  },
+  {
+    "term": "break even point",
+    "definition": "level of output where the marginal cost curve intersects the average cost curve at the minimum point of AC; if the price is at this point, the firm is earning zero economic profits",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/8-key-terms",
+    "chapter": "8: Perfect Competition"
+  },
+  {
+    "term": "entry",
+    "definition": "the long-run process of firms entering an industry in response to industry profits",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/8-key-terms",
+    "chapter": "8: Perfect Competition"
+  },
+  {
+    "term": "exit",
+    "definition": "the long-run process of firms reducing production and shutting down in response to industry losses",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/8-key-terms",
+    "chapter": "8: Perfect Competition"
+  },
+  {
+    "term": "long-run equilibrium",
+    "definition": "where all firms earn zero economic profits producing the output level where P = MR = MC and P = AC",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/8-key-terms",
+    "chapter": "8: Perfect Competition"
+  },
+  {
+    "term": "marginal revenue",
+    "definition": "the additional revenue gained from selling one more unit",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/8-key-terms",
+    "chapter": "8: Perfect Competition"
+  },
+  {
+    "term": "market structure",
+    "definition": "the conditions in an industry, such as number of sellers, how easy or difficult it is for a new firm to enter, and the type of products that are sold",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/8-key-terms",
+    "chapter": "8: Perfect Competition"
+  },
+  {
+    "term": "perfect competition",
+    "definition": "each firm faces many competitors that sell identical products",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/8-key-terms",
+    "chapter": "8: Perfect Competition"
+  },
+  {
+    "term": "price taker",
+    "definition": "a firm in a perfectly competitive market that must take the prevailing market price as given",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/8-key-terms",
+    "chapter": "8: Perfect Competition"
+  },
+  {
+    "term": "shutdown point",
+    "definition": "level of output where the marginal cost curve intersects the average variable cost curve at the minimum point of AVC; if the price is below this point, the firm should shut down immediately",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/8-key-terms",
+    "chapter": "8: Perfect Competition"
+  },
+  {
+    "term": "barriers to entry",
+    "definition": "the legal, technological, or market forces that may discourage or prevent potential competitors from entering a market",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/9-key-terms",
+    "chapter": "9: Monopoly"
+  },
+  {
+    "term": "copyright",
+    "definition": "a form of legal protection to prevent copying, for commercial purposes, original works of authorship, including books and music",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/9-key-terms",
+    "chapter": "9: Monopoly"
+  },
+  {
+    "term": "deregulation",
+    "definition": "removing government controls over setting prices and quantities in certain industries",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/9-key-terms",
+    "chapter": "9: Monopoly"
+  },
+  {
+    "term": "intellectual property",
+    "definition": "the body of law including patents, trademarks, copyrights, and trade secret law that protect the right of inventors to produce and sell their inventions",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/9-key-terms",
+    "chapter": "9: Monopoly"
+  },
+  {
+    "term": "legal monopoly",
+    "definition": "legal prohibitions against competition, such as regulated monopolies and intellectual property protection",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/9-key-terms",
+    "chapter": "9: Monopoly"
+  },
+  {
+    "term": "marginal profit",
+    "definition": "profit of one more unit of output, computed as marginal revenue minus marginal cost",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/9-key-terms",
+    "chapter": "9: Monopoly"
+  },
+  {
+    "term": "monopoly",
+    "definition": "a situation in which one firm produces all of the output in a market",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/9-key-terms",
+    "chapter": "9: Monopoly"
+  },
+  {
+    "term": "natural monopoly",
+    "definition": "economic conditions in the industry, for example, economies of scale or control of a critical resource, that limit effective competition",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/9-key-terms",
+    "chapter": "9: Monopoly"
+  },
+  {
+    "term": "patent",
+    "definition": "a government rule that gives the inventor the exclusive legal right to make, use, or sell the invention for a limited time",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/9-key-terms",
+    "chapter": "9: Monopoly"
+  },
+  {
+    "term": "predatory pricing",
+    "definition": "when an existing firm uses sharp but temporary price cuts to discourage new competition",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/9-key-terms",
+    "chapter": "9: Monopoly"
+  },
+  {
+    "term": "trade secrets",
+    "definition": "methods of production kept secret by the producing firm",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/9-key-terms",
+    "chapter": "9: Monopoly"
+  },
+  {
+    "term": "trademark",
+    "definition": "an identifying symbol or name for a particular good and can only be used by the firm that registered that trademark",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/9-key-terms",
+    "chapter": "9: Monopoly"
+  },
+  {
+    "term": "cartel",
+    "definition": "a group of firms that collude to produce the monopoly output and sell at the monopoly price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-key-terms",
+    "chapter": "10: Monopolistic Competition and Oligopoly"
+  },
+  {
+    "term": "collusion",
+    "definition": "when firms act together to reduce output and keep prices high",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-key-terms",
+    "chapter": "10: Monopolistic Competition and Oligopoly"
+  },
+  {
+    "term": "differentiated product",
+    "definition": "a product that consumers perceive as distinctive in some way",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-key-terms",
+    "chapter": "10: Monopolistic Competition and Oligopoly"
+  },
+  {
+    "term": "duopoly",
+    "definition": "an oligopoly with only two firms",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-key-terms",
+    "chapter": "10: Monopolistic Competition and Oligopoly"
+  },
+  {
+    "term": "game theory",
+    "definition": "a branch of mathematics that economists use to analyze situations in which players must make decisions and then receive payoffs based on what decisions the other players make",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-key-terms",
+    "chapter": "10: Monopolistic Competition and Oligopoly"
+  },
+  {
+    "term": "imperfectly competitive",
+    "definition": "firms and organizations that fall between the extremes of monopoly and perfect competition",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-key-terms",
+    "chapter": "10: Monopolistic Competition and Oligopoly"
+  },
+  {
+    "term": "kinked demand curve",
+    "definition": "a perceived demand curve that arises when competing oligopoly firms commit to match price cuts, but not price increases",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-key-terms",
+    "chapter": "10: Monopolistic Competition and Oligopoly"
+  },
+  {
+    "term": "monopolistic competition",
+    "definition": "many firms competing to sell similar but differentiated products",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-key-terms",
+    "chapter": "10: Monopolistic Competition and Oligopoly"
+  },
+  {
+    "term": "oligopoly",
+    "definition": "when a few large firms have all or most of the sales in an industry",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-key-terms",
+    "chapter": "10: Monopolistic Competition and Oligopoly"
+  },
+  {
+    "term": "prisoner’s dilemma",
+    "definition": "a game in which the gains from cooperation are larger than the rewards from pursuing self-interest",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-key-terms",
+    "chapter": "10: Monopolistic Competition and Oligopoly"
+  },
+  {
+    "term": "product differentiation",
+    "definition": "any action that firms do to make consumers think their products are different from their competitors'",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/10-key-terms",
+    "chapter": "10: Monopolistic Competition and Oligopoly"
+  },
+  {
+    "term": "acquisition",
+    "definition": "when one firm purchases another",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "antitrust laws",
+    "definition": "laws that give government the power to block certain mergers, and even in some cases to break up large firms into smaller ones",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "bundling",
+    "definition": "a situation in which multiple products are sold as one",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "concentration ratio",
+    "definition": "an early tool to measure the degree of monopoly power in an industry; measures what share of the total sales in the industry are accounted for by the largest firms, typically the top four to eight firms",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "cost-plus regulation",
+    "definition": "when regulators permit a regulated firm to cover its costs and to make a normal level of profit",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "exclusive dealing",
+    "definition": "an agreement that a dealer will sell only products from one manufacturer",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "four-firm concentration ratio",
+    "definition": "the percentage of the total sales in the industry that are accounted for by the largest four firms",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "Herfindahl-Hirschman Index (HHI)",
+    "definition": "approach to measuring market concentration by adding the square of the market share of each firm in the industry",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "market share",
+    "definition": "the percentage  of total sales in the market",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "merger",
+    "definition": "when two formerly separate firms combine to become a single firm",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "price cap regulation",
+    "definition": "when the regulator sets a price that a firm cannot exceed over the next few years",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "regulatory capture",
+    "definition": "when the supposedly regulated firms end up playing a large role in setting the regulations that they will follow and as a result, they “capture” the people usually through the promise of a job in that “regulated” industry once their term in government has ended",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "restrictive practices",
+    "definition": "practices that reduce competition but that do not involve outright agreements between firms to raise prices or to reduce the quantity produced",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "tying sales",
+    "definition": "a situation where a customer is allowed to buy one product only if the customer also buys another product",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/11-key-terms",
+    "chapter": "11: Monopoly and Antitrust Policy"
+  },
+  {
+    "term": "additional external cost",
+    "definition": "additional costs incurred by third parties outside the production process when a unit of output is produced",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "biodiversity",
+    "definition": "the full spectrum of animal and plant genetic material",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "command-and-control regulation",
+    "definition": "laws that specify allowable quantities of pollution and that also may detail which pollution-control technologies one must use",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "externality",
+    "definition": "a market exchange that affects a third party who is outside or “external” to the exchange; sometimes called a “spillover”",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "international externalities",
+    "definition": "externalities that cross national borders and that a single nation acting alone cannot resolve",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "market failure",
+    "definition": "When the market on its own does not allocate resources efficiently in a way that balances social costs and benefits; externalities are one example of a market failure",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "marketable permit program",
+    "definition": "a permit that allows a firm to emit a certain amount of pollution; firms with more permits than pollution can sell the remaining permits to other firms",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "negative externality",
+    "definition": "a situation where a third party, outside the transaction, suffers from a market transaction by others",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "pollution charge",
+    "definition": "a tax imposed on the quantity of pollution that a firm emits; also called a pollution tax",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "positive externality",
+    "definition": "a situation where a third party, outside the transaction, benefits from a market transaction by others",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "property rights",
+    "definition": "the legal rights of ownership on which others are not allowed to infringe without paying compensation",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "social costs",
+    "definition": "costs that include both the private costs incurred by firms and also additional costs incurred by third parties outside the production process, like costs of pollution",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "spillover",
+    "definition": "see externality",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/12-key-terms",
+    "chapter": "12: Environmental Protection and Negative Externalities"
+  },
+  {
+    "term": "external benefits (or positive externalities)",
+    "definition": "beneficial spillovers to a third party of parties, who did not purchase the good or service that provided the externalities",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-key-terms",
+    "chapter": "13: Positive Externalities and Public Goods"
+  },
+  {
+    "term": "free rider",
+    "definition": "those who want others to pay for the public good and then plan to use the good themselves; if many people act as free riders, the public good may never be provided",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-key-terms",
+    "chapter": "13: Positive Externalities and Public Goods"
+  },
+  {
+    "term": "intellectual property",
+    "definition": "the body of law including patents, trademarks, copyrights, and trade secret law that protect the right of inventors to produce and sell their inventions",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-key-terms",
+    "chapter": "13: Positive Externalities and Public Goods"
+  },
+  {
+    "term": "nonexcludable",
+    "definition": "when it is costly or impossible to exclude someone from using the good, and thus hard to charge for it",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-key-terms",
+    "chapter": "13: Positive Externalities and Public Goods"
+  },
+  {
+    "term": "nonrivalrous",
+    "definition": "even when one person uses the good, others can also use it",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-key-terms",
+    "chapter": "13: Positive Externalities and Public Goods"
+  },
+  {
+    "term": "positive externalities",
+    "definition": "beneficial spillovers to a third party or parties",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-key-terms",
+    "chapter": "13: Positive Externalities and Public Goods"
+  },
+  {
+    "term": "private benefits",
+    "definition": "the benefits a person who consumes a good or service receives, or a new product's benefits or process that a company invents that the company captures",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-key-terms",
+    "chapter": "13: Positive Externalities and Public Goods"
+  },
+  {
+    "term": "private rates of return",
+    "definition": "when the estimated rates of return go primarily to an individual; for example, earning interest on a savings account",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-key-terms",
+    "chapter": "13: Positive Externalities and Public Goods"
+  },
+  {
+    "term": "public good",
+    "definition": "good that is nonexcludable and non-rival, and thus is difficult for market producers to sell to individual consumers",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-key-terms",
+    "chapter": "13: Positive Externalities and Public Goods"
+  },
+  {
+    "term": "social benefits",
+    "definition": "the sum of private benefits and external benefits",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-key-terms",
+    "chapter": "13: Positive Externalities and Public Goods"
+  },
+  {
+    "term": "social rate of return",
+    "definition": "when the estimated rates of return go primarily to society; for example, providing free education",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/13-key-terms",
+    "chapter": "13: Positive Externalities and Public Goods"
+  },
+  {
+    "term": "affirmative action",
+    "definition": "active efforts by government or businesses that give special rights to minorities in hiring, promotion, or access to education to make up for past discrimination",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/14-key-terms",
+    "chapter": "14: Labor Markets and Income"
+  },
+  {
+    "term": "bilateral monopoly",
+    "definition": "a labor market with a monopsony on the demand side and a union on the supply side",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/14-key-terms",
+    "chapter": "14: Labor Markets and Income"
+  },
+  {
+    "term": "collective bargaining",
+    "definition": "negotiations between unions and a firm or firms",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/14-key-terms",
+    "chapter": "14: Labor Markets and Income"
+  },
+  {
+    "term": "discrimination",
+    "definition": "actions based on the belief that members of a certain group or groups are in some way inferior solely because of a factor such as race, gender, or religion",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/14-key-terms",
+    "chapter": "14: Labor Markets and Income"
+  },
+  {
+    "term": "first rule of labor markets",
+    "definition": "an employer will never pay a worker more than the value of the worker's marginal productivity to the firm",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/14-key-terms",
+    "chapter": "14: Labor Markets and Income"
+  },
+  {
+    "term": "monopsony",
+    "definition": "a labor market where there is only one employer",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/14-key-terms",
+    "chapter": "14: Labor Markets and Income"
+  },
+  {
+    "term": "perfectly competitive labor market",
+    "definition": "a labor market where neither suppliers of labor nor demanders of labor have any market power; thus, an employer can hire all the workers they would like at the going market wage",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/14-key-terms",
+    "chapter": "14: Labor Markets and Income"
+  },
+  {
+    "term": "earned income tax credit (EITC)",
+    "definition": "a method of assisting the working poor through the tax system",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "effective income tax",
+    "definition": "percentage of total taxes paid divided by total income",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "estate tax",
+    "definition": "a tax imposed on the value of an inheritance",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "income",
+    "definition": "a flow of money received, often measured on a monthly or an annual basis",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "income inequality",
+    "definition": "when one group receives a disproportionate share of total income or wealth than others",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "Lorenz curve",
+    "definition": "a graph that compares the cumulative income actually received to a perfectly equal distribution of income; it shows the share of population on the horizontal axis and the cumulative percentage of total income received on the vertical axis",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "Medicaid",
+    "definition": "a federal–state joint program enacted in 1965 that provides medical insurance for certain (not all) people with a low-income, including those near the poverty line as well as those below the poverty line, and focusing on low-income families with children, the low-income elderly, and people with disabilities",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "poverty",
+    "definition": "the situation of being below a certain level of income one needs for a basic standard of living",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "poverty line",
+    "definition": "the specific amount of income one requires for a basic standard of living",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "poverty rate",
+    "definition": "percentage of the population living below the poverty line",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "poverty trap",
+    "definition": "antipoverty programs set up so that government benefits decline substantially as people earn more income—as a result, working provides little financial gain",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "progressive tax system",
+    "definition": "a tax system in which the rich pay a higher percentage of their income in taxes, rather than a higher absolute amount",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "quintile",
+    "definition": "dividing a group into fifths, a method economists often use to look at distribution of income",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "redistribution",
+    "definition": "taking income from those with higher incomes and providing income to those with lower incomes",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "safety net",
+    "definition": "the group of government programs that provide assistance to people at or near the poverty line",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "Supplemental Nutrition Assistance Program (SNAP)",
+    "definition": "a federally funded program, started in 1964, in which each month poor people receive SNAP cards they can use to buy food",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "wealth",
+    "definition": "the sum of the value of all assets, including money in bank accounts, financial investments, a pension fund, and the value of a home",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/15-key-terms",
+    "chapter": "15: Poverty and Economic Inequality"
+  },
+  {
+    "term": "adverse selection",
+    "definition": "when groups with inherently higher risks than the average person seek out insurance, thus straining the insurance system",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "asymmetric information",
+    "definition": "a situation where the seller or the buyer has more information than the other regarding the quality of the item for sale",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "coinsurance",
+    "definition": "when an insurance policyholder pays a percentage of a loss, and the insurance company pays the remaining cost",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "collateral",
+    "definition": "something valuable—often property or equipment—that a lender would have a right to seize and sell if the buyer does not repay the loan",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "copayment",
+    "definition": "when an insurance policyholder must pay a small amount for each service, before insurance covers the rest",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "cosigner",
+    "definition": "another person or firm who legally pledges to repay some or all of the money on a loan if the original borrower does not",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "deductible",
+    "definition": "an amount that the insurance policyholders must pay out of their own pocket before the insurance coverage pays anything",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "fee-for-service",
+    "definition": "when medical care providers are paid according to the services they provide",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "health maintenance organization (HMO)",
+    "definition": "an organization that provides health care and is paid a fixed amount per person enrolled in the plan—regardless of how many services are provided",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "imperfect information",
+    "definition": "a situation where either the buyer or the seller, or both, are uncertain about the qualities of what they are buying and selling",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "insurance",
+    "definition": "method of protecting a person from financial loss, whereby policy holders make regular payments to an insurance entity; the insurance firm then remunerates a group member who suffers significant financial damage from an event covered by the policy",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "money-back guarantee",
+    "definition": "a promise that the seller will refund the buyer’s money under certain conditions",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "moral hazard",
+    "definition": "when people have insurance against a certain event, they are less likely to guard against that event occurring",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "occupational license",
+    "definition": "licenses issued by government agencies, which indicate that a worker has completed a certain type of education or passed a certain test",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "premium",
+    "definition": "payment made to an insurance company",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "risk group",
+    "definition": "a group that shares roughly the same risks of an adverse event occurring",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "service contract",
+    "definition": "the buyer pays an extra amount and the seller agrees to fix anything specified in the contract that goes wrong for a set time period",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "warranty",
+    "definition": "a promise to fix or replace the good for a certain period of time",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/16-key-terms",
+    "chapter": "16: Information, Risk, and Insurance"
+  },
+  {
+    "term": "actual rate of return",
+    "definition": "the total rate of return, including capital gains and interest paid on an investment at the end of a time period",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "bond",
+    "definition": "a financial contract through which a borrower like a corporation, a city or state, or the federal government agrees to repay the amount that it borrowed and also a rate of interest over a period of time in the future",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "bond yield",
+    "definition": "the rate of return a bond is expected to pay at the time of purchase",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "bondholder",
+    "definition": "someone who owns bonds and receives the interest payments",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "capital gain",
+    "definition": "a financial gain from buying an asset, like a share of stock or a house, and later selling it at a higher price",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "certificate of deposit (CD)",
+    "definition": "a mechanism for a saver to deposit funds at a bank and promise to leave them at the bank for a time, in exchange for a higher interest rate",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "checking account",
+    "definition": "a bank account that typically pays little or no interest, but that gives easy access to money, either by writing a check or by using a “debit card”",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "compound interest",
+    "definition": "an interest rate calculation on the principal plus the accumulated interest",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "corporate bond",
+    "definition": "a bond issued by firms that wish to borrow",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "corporate governance",
+    "definition": "the name economists give to the institutions that are supposed to watch over top executives in companies that shareholders own",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "corporation",
+    "definition": "a business owned by shareholders who have limited liability for the company’s debt yet a share of the company’s profits; may be private or public and may or may not have publicly-traded stock",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "coupon rate",
+    "definition": "the interest rate paid on a bond; can be annual or semi-annual",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "debit card",
+    "definition": "a card that lets the person make purchases, and the financial institution immediately deducts cost from that person’s checking account",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "diversification",
+    "definition": "investing in a wide range of companies to reduce the level of risk",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "dividend",
+    "definition": "a direct payment from a firm to its shareholders",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "equity",
+    "definition": "the monetary value a homeowner would have after selling the house and repaying any outstanding bank loans used to buy the house",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "expected rate of return",
+    "definition": "how much a project or an investment is expected to return to the investor, either in future interest payments, capital gains, or increased profitability",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "face value",
+    "definition": "the amount that the bond issuer or borrower agrees to pay the investor",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "financial intermediary",
+    "definition": "an institution, like a bank, that receives money from savers and provides funds to borrowers",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "high-yield bonds",
+    "definition": "bonds that offer relatively high interest rates to compensate for their relatively high chance of default",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "index fund",
+    "definition": "a mutual fund that seeks only to mimic the market's overall performance",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "initial public offering (IPO)",
+    "definition": "the first sale of shares of stock by a firm to outside investors",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "junk bonds",
+    "definition": "see high-yield bonds",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "liquidity",
+    "definition": "refers to how easily one can exchange money or financial assets for a good or service",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "maturity date",
+    "definition": "the date that a borrower must repay a bond",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "municipal bonds",
+    "definition": "a bond issued by cities that wish to borrow",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "mutual funds",
+    "definition": "funds that buy a range of stocks or bonds from different companies, thus allowing an investor an easy way to diversify",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "partnership",
+    "definition": "a company run by a group as opposed to an individual",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "present value",
+    "definition": "a bond’s current price at a given time",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "private company",
+    "definition": "a firm frequently owned by the people who generally run it on a day-to-day basis",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "public company",
+    "definition": "a firm that has sold stock to the public, which in turn investors then can buy and sell",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "risk",
+    "definition": "a measure of the uncertainty of that project’s profitability",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "savings account",
+    "definition": "a bank account that pays an interest rate, but withdrawing money typically requires a trip to the bank or an automatic teller machine",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "shareholders",
+    "definition": "people who own at least some shares of stock in a firm",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "shares",
+    "definition": "a firm's stock, divided into individual portions",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "simple interest",
+    "definition": "an interest rate calculation only on the principal amount",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "sole proprietorship",
+    "definition": "a company run by an individual as opposed to a group",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "stock",
+    "definition": "a specific firm's claim on partial ownership",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "Treasury bond",
+    "definition": "a bond issued by the federal government through the U.S. Department of the Treasury",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "venture capital",
+    "definition": "financial investments in new companies that are still relatively small in size, but that have potential to grow substantially",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/17-key-terms",
+    "chapter": "17: Financial Markets"
+  },
+  {
+    "term": "logrolling",
+    "definition": "the situation in which groups of legislators all agree to vote for a package of otherwise unrelated laws that they individually favor",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/18-key-terms",
+    "chapter": "18: Public Economy"
+  },
+  {
+    "term": "median voter theory",
+    "definition": "theory that politicians will try to match policies to what pleases the median voter preferences",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/18-key-terms",
+    "chapter": "18: Public Economy"
+  },
+  {
+    "term": "pork-barrel spending",
+    "definition": "spending that benefits mainly a single political district",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/18-key-terms",
+    "chapter": "18: Public Economy"
+  },
+  {
+    "term": "rational ignorance",
+    "definition": "the theory that rational people will not vote if  the costs of becoming informed and voting are too high or because they know their vote will not be decisive in the election",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/18-key-terms",
+    "chapter": "18: Public Economy"
+  },
+  {
+    "term": "special interest groups",
+    "definition": "groups that are small in number relative to the nation, but well organized and thus exert a disproportionate effect on political outcomes",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/18-key-terms",
+    "chapter": "18: Public Economy"
+  },
+  {
+    "term": "voting cycle",
+    "definition": "the situation in which a majority prefers A over B, B over C, and C over A",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/18-key-terms",
+    "chapter": "18: Public Economy"
+  },
+  {
+    "term": "absolute advantage",
+    "definition": "when one country has more resources, more productive resources, or a natural endowment to produce a good compared to another country; when a country can produce more of a good compared to another country",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/19-key-terms",
+    "chapter": "19: International Trade"
+  },
+  {
+    "term": "gain from trade",
+    "definition": "a country that can consume more than it can produce as a result of specialization and trade",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/19-key-terms",
+    "chapter": "19: International Trade"
+  },
+  {
+    "term": "intra-industry trade",
+    "definition": "international trade of goods within the same industry",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/19-key-terms",
+    "chapter": "19: International Trade"
+  },
+  {
+    "term": "splitting up the value chain",
+    "definition": "many of the different stages of producing a good happen in different geographic locations",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/19-key-terms",
+    "chapter": "19: International Trade"
+  },
+  {
+    "term": "tariffs",
+    "definition": "taxes that governments place on imported goods",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/19-key-terms",
+    "chapter": "19: International Trade"
+  },
+  {
+    "term": "value chain",
+    "definition": "how a good is produced in stages",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/19-key-terms",
+    "chapter": "19: International Trade"
+  },
+  {
+    "term": "anti-dumping laws",
+    "definition": "laws that block imports sold below the cost of production and impose tariffs that would increase the price of these imports to reflect their cost of production",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  },
+  {
+    "term": "common market",
+    "definition": "economic agreement between countries to allow free trade in goods, services, labor, and financial capital between members while having a common external trade policy",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  },
+  {
+    "term": "disruptive market change",
+    "definition": "innovative new product or production technology which disrupts the status quo in a market, leading the innovators to earn more income and profits and the other firms to lose income and profits, unless they can come up with their own innovations",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  },
+  {
+    "term": "dumping",
+    "definition": "selling internationally traded goods below their cost of production",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  },
+  {
+    "term": "economic union",
+    "definition": "economic agreement between countries to allow free trade between members, a common external trade policy, and coordinated monetary and fiscal policies",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  },
+  {
+    "term": "free trade agreement",
+    "definition": "economic agreement between countries to allow free trade between members",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  },
+  {
+    "term": "General Agreement on Tariffs and Trade (GATT)",
+    "definition": "forum in which nations could come together to negotiate reductions in tariffs and other barriers to trade; the precursor to the World Trade Organization",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  },
+  {
+    "term": "import quotas",
+    "definition": "numerical limits on the quantity of products that a country can import",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  },
+  {
+    "term": "national interest argument",
+    "definition": "the argument that there are compelling national interests against depending on key imports from other nations",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  },
+  {
+    "term": "nontariff barriers",
+    "definition": "ways a nation can draw up rules, regulations, inspections, and paperwork to make it more costly or difficult to import products",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  },
+  {
+    "term": "protectionism",
+    "definition": "government policies to reduce or block imports",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  },
+  {
+    "term": "race to the bottom",
+    "definition": "when production locates in countries with the lowest environmental (or other) standards, putting pressure on all countries to reduce their environmental standards",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  },
+  {
+    "term": "World Trade Organization (WTO)",
+    "definition": "organization that seeks to negotiate reductions in barriers to trade and to adjudicate complaints about violations of international trade policy; successor to the General Agreement on Tariffs and Trade (GATT)",
+    "source": "OpenStax Principles of Microeconomics 3e",
+    "source_url": "https://openstax.org/books/principles-microeconomics-3e/pages/20-key-terms",
+    "chapter": "20: Globalization and Protectionism"
+  }
+]
